@@ -1,0 +1,22 @@
+{
+  "name": "assignment-1-backend",
+  "version": "1.0.0",
+  "description": "Simple Express + MongoDB server for creating a user (beginner level).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "beginner"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.7.0"
+  }
+}
